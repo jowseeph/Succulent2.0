@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Humidity Monitor for Succulent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🌵 Succulent Monitor</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <div class="container">
+    <h1>🌵Succulent Temperature Checker</h1>
+    <input type="number" id="temperature" placeholder="Temperature (°C)">
+    <button onclick="checkTemperature()">Check</button>
+    <p id="result"></p>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
